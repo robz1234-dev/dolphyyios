@@ -501,4 +501,4 @@ struct SettingsView: View {
             .navigationTitle("Réglages")
         }
     }
-}
+} 
