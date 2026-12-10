@@ -1,0 +1,28 @@
+name: Dolphy
+
+options:
+  deploymentTarget:
+    iOS: "17.0"
+
+targets:
+  Dolphy:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.roby.dolphy
+        PRODUCT_NAME: Dolphy
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Dolphy
+        INFOPLIST_KEY_NSLocalNetworkUsageDescription: "Dolphy utilise le réseau local pour communiquer avec les appareils compatibles."
+        INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription: "Dolphy utilise le Bluetooth pour les fonctions compatibles."
+
+schemes:
+  Dolphy:
+    build:
+      targets:
+        Dolphy: all
