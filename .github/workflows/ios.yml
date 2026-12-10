@@ -51,4 +51,4 @@ jobs:
         with:
           name: Dolphy-IPA
           path: Dolphy.ipa
-          if-no-files-found: error
+          if-no-files-found: error code
